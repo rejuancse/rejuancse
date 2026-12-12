@@ -22,5 +22,5 @@ I’m a seasoned full-stack software developer with a strong track record of sol
 - CodePen: https://codepen.io/Rejuan-Ahamed-the-selector
 - Email: rejuan.17bd@gmail.com
 
-**Portfolio**
-https://rejuan-ahamed.vercel.app/ 
+**Portfolio** 
+https://rejuanahamed.com/
