@@ -1,6 +1,6 @@
 ## Hi there, I am Rejuan Ahamed 👋
 
-I’m a seasoned full-stack software developer with a strong track record of solving complex problems using modern technologies. I prioritize continuous learning, automation for efficiency, clean and maintainable code, team trust, empathetic leadership, and delivering meaningful, high-impact results.
+Senior Software Engineer specializing in React, TypeScript, modern JavaScript, WordPress, and full-stack web development, with expertise in building high-performance web applications, scalable UI components, and user-focused digital experiences.
 
 **Technical Expertise**
 - **Programming & Best Practices:** JavaScript (ES6+), TypeScript, PHP, OOP, Clean Code, Design Patterns
